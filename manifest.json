@@ -1,0 +1,31 @@
+{
+  "name": "台灣 16 張麻將 — 尊榮翡翠廳",
+  "short_name": "台灣16張麻將",
+  "description": "台灣 16 張麻將：好友連線開桌、AI 補位、虛擬金幣商城與限定造型",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#091310",
+  "theme_color": "#0d1d17",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
